@@ -15846,6 +15846,14 @@ PrefabInstance:
       propertyPath: deathSound
       value: 
       objectReference: {fileID: 8300000, guid: 64d55d23ff31ffb469ed819269b787f0, type: 3}
+    - target: {fileID: 2542195961544200993, guid: aa8b3005baf69894faa72274bcfcd346, type: 3}
+      propertyPath: groundDrag
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2542195961544200993, guid: aa8b3005baf69894faa72274bcfcd346, type: 3}
+      propertyPath: maxSlopeAngle
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 3767895172912495352, guid: aa8b3005baf69894faa72274bcfcd346, type: 3}
       propertyPath: m_Name
       value: Player
